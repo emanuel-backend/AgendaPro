@@ -1,5 +1,8 @@
 # AgendaPro
 
+Aluno: Emanuel Santos da Silva
+Número: 13º
+
 Aplicação web para organizar contatos pessoais e profissionais em uma agenda simples e visual. Cada contato pode ter telefone, e-mail, categoria, observações e foto.
 
 > **Escopo:** o AgendaPro gerencia contatos; não é um calendário de compromissos ou agendamentos.
