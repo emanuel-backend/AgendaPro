@@ -1,7 +1,7 @@
 # AgendaPro
 
-Aluno: Emanuel Santos da Silva
-Número: 13º
+**Aluno:** Emanuel Santos da Silva  
+**Número:** 13º
 
 Aplicação web para organizar contatos pessoais e profissionais em uma agenda simples e visual. Cada contato pode ter telefone, e-mail, categoria, observações e foto.
 
@@ -59,7 +59,7 @@ Crie o arquivo do banco de dados SQLite, caso ele ainda não exista:
 touch database/database.sqlite
 ```
 
-No Windows PowerShell, os comandos equivalentes são:
+No Windows PowerShell, utilize:
 
 ```powershell
 Copy-Item .env.example .env
@@ -68,7 +68,7 @@ New-Item -ItemType File -Path database/database.sqlite -Force
 
 Confira no `.env` se o banco está configurado para SQLite:
 
-```dotenv
+```env
 DB_CONNECTION=sqlite
 ```
 
@@ -100,7 +100,7 @@ O seeder cria ou atualiza esta conta:
 |---|---|
 | `admin@admin.com` | `admin123` |
 
-**Importante:** essas credenciais são somente para desenvolvimento local. Troque a senha antes de disponibilizar a aplicação e não execute esse seeder em produção sem antes alterar as credenciais em `database/seeders/AdminSeeder.php` — executar o seeder novamente redefine a senha para o valor configurado nele.
+**Importante:** essas credenciais são somente para desenvolvimento local. Troque a senha antes de disponibilizar a aplicação e não execute esse seeder em produção sem antes alterar as credenciais em `database/seeders/AdminSeeder.php`, pois executar o seeder novamente redefine a senha para o valor configurado nele.
 
 ### 6. Inicie a aplicação
 
